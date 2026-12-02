@@ -1,0 +1,10 @@
+{
+  "name": "tixsdk",
+  "version": "0.1.0",
+  "description": "Inference-hedge testnet SDK: index prints, cap quotes, contract math. Testnet only, no token.",
+  "type": "module",
+  "main": "src/index.ts",
+  "license": "MIT",
+  "scripts": { "test": "node --test --experimental-strip-types test/sdk.test.ts" },
+  "engines": { "node": ">=22.6" }
+}

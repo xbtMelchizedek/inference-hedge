@@ -1,0 +1,13 @@
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+formal/node_modules/
+node_modules/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+.env.*
+*.key
+*.seed
+deployer.json

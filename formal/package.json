@@ -1,0 +1,16 @@
+{
+  "name": "inference-hedge-formal",
+  "version": "1.0.0",
+  "description": "Quint model of the money invariants",
+  "scripts": {
+    "check": "quint run money.qnt --main=money --invariant=all_inv --max-samples=20000 --max-steps=40 --seed=0x2026"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@informalsystems/quint": "^0.35.0"
+  },
+  "private": true
+}
